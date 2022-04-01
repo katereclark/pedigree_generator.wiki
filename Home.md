@@ -1,2 +1,2 @@
 Welcome to the Pedigree Chart Generator wiki!
-![Home Page](/images/main-1.jpg)
+![Pedigree chart input 1](/images/main-1.jpg)
